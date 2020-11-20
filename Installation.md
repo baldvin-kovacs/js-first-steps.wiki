@@ -1,17 +1,17 @@
 ## Install Node.js
 
-Dowload and install [Node JS](https://nodejs.org/en/) . Choose the LTS version.
+Dowload and install [Node JS](https://nodejs.org/en/) . Choose the LTS version:
 
 ![NodeJS install](nodejs-install.png)
 
 Go through the installation questions by accepting the default for everything.
 
-Try if the installation was successful:
+### Try if the installation was successful:
 
 -   Type the first few characters of `Powershell` into your Windows menu search box.
--   Open the `Powershell` app.
+-   Open the `Powershell` app:<br>
     ![Open powershell](open-powershell.png)
--   Type the command `node --version` and see if you get a response like this:
+-   Type the command `node --version` and see if you get a response like this:<br>
     ![Node version](node-version.png)
 
 ## Install Visual Studio Code
